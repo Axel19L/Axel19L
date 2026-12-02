@@ -130,4 +130,3 @@ Most client work lives in private repos, so here's what each system does and wha
 - ✉️ Personal: [lerouxaxel19@gmail.com](mailto:lerouxaxel19@gmail.com)
 - 🔗 LinkedIn: [axel-le-roux](https://www.linkedin.com/in/axel-le-roux-a9b217242/)
 
-<p align="center"><i>Lo hacemos nosotros. Lo mantenemos nosotros.</i></p>
